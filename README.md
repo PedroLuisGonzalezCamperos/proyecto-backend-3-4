@@ -49,7 +49,7 @@ proyecto-backend-3-4
 Clonar el repositorio.
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/PedroLuisGonzalezCamperos/proyecto-backend-3-4.git
 ```
 
 Entrar al proyecto.
